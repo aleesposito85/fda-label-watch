@@ -31,14 +31,12 @@ The recommended dose of ELIQUIS is 2.5 mg taken orally twice daily after at leas
 
 ## 2.2 Recommended Dose in Pediatric Patients
 
-Treatment of Venous Thromboembolism (VTE) and Reduction in the Risk of Recurrent VTE in Pediatric Patients
+### Treatment of Venous Thromboembolism (VTE) and Reduction in the Risk of Recurrent VTE in Pediatric Patients
 
 The recommended dose of ELIQUIS is based on the patient’s weight, see Table 1.
 Adjust the dose according to weight-tier as treatment progresses.
 Initiate ELIQUIS treatment for pediatric patients from birth to less than 18 years of age following at least 5 days of initial anticoagulation therapy.
 Individualize duration of overall therapy after careful assessment of the treatment benefit and the risk for bleeding.
-
-Table 1: Dose Recommendation in Pediatric Patients from Birth to less than 18 Years of Age for the Treatment of VTE and Reduction in the Risk of Recurrent VTE
 
 | Days 1-7 | Days 8 and beyond
 Presentation | Body weight (kg) | Dosing schedule | Dosing schedule
