@@ -69,8 +69,9 @@ If cholelithiasis is suspected, gallbladder diagnostic studies and appropriate c
 Non-arteritic anterior ischemic optic neuropathy (NAION), a rare condition that can result in acute, painless decreased vision in one eye, including permanent loss of vision, has been reported in patients treated with GLP-1 receptor agonists.
 Based on published literature, the annual incidence of NAION is 2.3 to 10.2 cases per 100,000 persons in adults older than 50 years of age.
 Data from an analysis of randomized controlled clinical trials for multiple GLP-1 receptor agonists showed an occurrence of 6.4 NAION cases per 100,000 person-years in GLP-1 receptor agonist-treated patients versus 3.8 NAION cases per 100,000 person-years in placebo- or non-GLP-1 receptor agonist comparator-treated patients.
+The available data have not established a causal relationship between GLP-1 receptor agonist treatment and NAION.
 
-Patients with a history of NAION are at increased risk of recurrence.
+Patients with a history of NAION are at increased risk of another NAION event in either eye.
 Instruct patients to immediately report sudden onset of acute, painless decreased vision; visual field deficits; or other visual disturbance in one eye.
 If NAION is suspected, promptly refer the patient to an ophthalmologist for evaluation.
 Consider discontinuing MOUNJARO in patients who develop NAION, unless the benefits of treatment clearly outweigh the risks.
